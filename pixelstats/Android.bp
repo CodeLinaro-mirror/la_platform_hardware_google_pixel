@@ -163,7 +163,6 @@ cc_library {
         "ChargeStatsReporter.cpp",
         "DisplayStatsReporter.cpp",
         "DropDetect.cpp",
-        "JsonConfigUtils.cpp",
         "MmMetricsReporter.cpp",
         "MitigationStatsReporter.cpp",
         "MitigationDurationReporter.cpp",
@@ -191,7 +190,6 @@ cc_library {
         "libutils",
         "libsensorndkbridge",
         "pixelatoms-cpp",
-        "libjsoncpp",
     ],
     export_shared_lib_headers: [
         "android.frameworks.stats-V2-ndk",
